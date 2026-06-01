@@ -1,0 +1,7 @@
+body {
+    font-size: 10px;
+}
+.contenedor {
+    display: flex;
+    justify-content: center;
+}

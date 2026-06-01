@@ -1,0 +1,9 @@
+body {
+    font-size: 10px;
+}
+
+.menu-lateral {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}

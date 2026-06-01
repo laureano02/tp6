@@ -1,0 +1,11 @@
+body {
+    font-size: 10px;
+}
+.logo {
+    display: flex;
+    justify-content: flex-start;
+}
+.enlaces {
+    display: flex;
+    justify-content: flex-end;
+}
